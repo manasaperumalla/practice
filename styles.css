@@ -1,0 +1,24 @@
+body{
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+    margin: 0px;
+}
+p{
+    font-size: 10px;
+}
+a{
+    margin: 10px;
+    padding: 15px;
+    text-decoration: None;
+    color: white;
+}
+header{
+    padding:10px;
+    color: white;
+    background-color: blue;
+}
+h3{
+    margin-top: 10px;
+    color:navy;
+}
